@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "events": [
     {
       "start": "2026-10-09",
@@ -202,7 +202,8 @@
       "end": "2026-12-12",
       "name": "Snooker Shoot Out",
       "sport": "Snooker",
-      "place": "Blackpool"
+      "place": "Tower Circus, Blackpool (Angleterre)",
+      "holder": "Alfie Burden"
     },
     {
       "start": "2026-12-11",
@@ -210,7 +211,7 @@
       "name": "Championnat du monde PDC",
       "sport": "Fléchettes",
       "place": "Alexandra Palace, Londres",
-      "holder": "Luke Littler (7-1 van Veen en 2026) — 128 joueurs, 5 M£ dont 1 M£ au vainqueur ; 1er tour 11-19 déc., 2e tour 20-23, 3e tour 27-29, 8es 29-30, quarts 1er janv., demies 2, finale dim. 3 janv. (Sporting News) ; 1er tour : Littler-Kist, Wade-Greaves, van Veen-Krueger, Price-Raymond Smith, Humphries-Bates (Sky, Dave)"
+      "holder": "Luke Littler (7-1 van Veen en 2026) — 128 joueurs, 5 M£ dont 1 M£ au vainqueur ; 1er tour 11-19 déc., 2e tour 20-23, 3e tour 27-29, 8es 29-30, quarts 1er janv., demies 2, finale dim. 3 janv. (Sporting News) ; 1er tour : Littler-Kist, Wade-Greaves, van Veen-Krueger, Price-Raymond Smith, Humphries-Bates (Sky, Dave) ; ouverture ven. 11 déc. à 20 h (Paris) : Cullen-T. Morris, Hopp-Ritchie, Littler-Kist, de Graaf-Fidler (Sky, The Scotsman) ; pause du 24 au 26 déc."
     },
     {
       "start": "2026-12-12",
