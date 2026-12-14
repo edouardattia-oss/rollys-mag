@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "start": "2026-10-09",
@@ -225,7 +225,8 @@
       "end": "2026-12-20",
       "name": "Scottish Open",
       "sport": "Snooker",
-      "place": "Édimbourg"
+      "place": "Meadowbank Sports Centre, Édimbourg (Écosse)",
+      "holder": "Chris Wakelin"
     },
     {
       "start": "2027-03-27",
