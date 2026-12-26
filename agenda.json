@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "start": "2026-10-09",
@@ -148,7 +148,7 @@
       "name": "2e tournoi national de blackball (FFB)",
       "sport": "Billard anglais",
       "place": "Gymnase du COSEC, Albi (Tarn)",
-      "holder": "Finales sur Sport en France : Femmes sam. 21 à 11 h, Masters dim. 22 à 12 h (FFB) ; résultats non publiés au 23/11"
+      "holder": "Vainqueurs 2026 (FFB) : Masters Christophe Lambert (8-7 Ballon), Femmes Sabrilla Brunet"
     },
     {
       "start": "2026-11-27",
@@ -227,6 +227,22 @@
       "sport": "Snooker",
       "place": "Meadowbank Sports Centre, Édimbourg (Écosse)",
       "holder": "Chris Wakelin (éliminé 4-3 par Ford) — 2026 : Wu Yize (9-3 contre Zhou Yuelong, 4e titre classé, 100 000 £ ; SnookerHQ, Sporting Life)"
+    },
+    {
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "name": "3e tournoi national de blackball (FFB)",
+      "sport": "Billard anglais",
+      "place": "Saint-Nicolas-de-Port (Meurthe-et-Moselle)",
+      "holder": "Vainqueurs 2026 (FFB) : Masters Christophe Lambert, Femmes Anaïs Dehan"
+    },
+    {
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "name": "4e tournoi national de blackball (FFB)",
+      "sport": "Billard anglais",
+      "place": "Villeneuve-sur-Lot (Lot-et-Garonne)",
+      "holder": "À partir du 15 janvier selon la FFB (date de fin à confirmer)"
     },
     {
       "start": "2027-03-27",
