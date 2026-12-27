@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
     {
       "start": "2026-10-09",
@@ -235,6 +235,14 @@
       "sport": "Billard anglais",
       "place": "Saint-Nicolas-de-Port (Meurthe-et-Moselle)",
       "holder": "Vainqueurs 2026 (FFB) : Masters Christophe Lambert, Femmes Anaïs Dehan"
+    },
+    {
+      "start": "2027-01-10",
+      "end": "2027-01-17",
+      "name": "Masters (Triple Couronne)",
+      "sport": "Snooker",
+      "place": "Alexandra Palace, Londres",
+      "holder": "Kyren Wilson (10-6 contre John Higgins en 2026)"
     },
     {
       "start": "2027-01-15",
